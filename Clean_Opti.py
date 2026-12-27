@@ -132,7 +132,7 @@ with st.sidebar:
                 sql("INSERT OR REPLACE INTO personnes VALUES (?,?)", (i, n))
             st.rerun()
 
-st.title("Clean Opti - Partage Equitable 🧹")
+st.title("Clean Opti🧹")
 if len(noms) < 2:
     st.info("Commencez par saisir vos deux prénoms dans le menu de gauche.")
     st.stop()
